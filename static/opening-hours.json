@@ -220,6 +220,15 @@
       "comment": "Bike Only"
     },
     {
+      "date": "2026-11-24",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "helpers": [
+        "Johannes"
+      ],
+      "comment": "Scooter Only"
+    },
+    {
       "date": "2026-11-27",
       "startTime": "17:30",
       "endTime": "20:30",
@@ -236,6 +245,24 @@
       "helpers": [
         "Johannes",
         "Konstanze"
+      ],
+      "comment": "Scooter Only"
+    },
+    {
+      "date": "2026-12-10",
+      "startTime": "17:30",
+      "endTime": "20:00",
+      "helpers": [
+        "Gustav"
+      ],
+      "comment": "Scooter Only"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "helpers": [
+        "Gustav"
       ],
       "comment": "Scooter Only"
     },
