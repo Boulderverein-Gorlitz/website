@@ -1,17 +1,7 @@
 {
   "closingDays": [
     {
-      "from": "2026-11-22"
-    },
-    {
-      "from": "2026-11-26",
-      "comment": "Rabryka-Workshop",
-      "link": "https://www.rabryka.eu/de/Kalender.html#14233"
-    },
-    {
-      "from": "2026-11-28",
-      "comment": "BMX-Workshop",
-      "link": "https://eveeno.com/372465013"
+      "from": "2026-12-05"
     },
     {
       "from": "2026-12-13"
@@ -246,7 +236,7 @@
         "Johannes",
         "Konstanze"
       ],
-      "comment": "Scooter Only"
+      "comment": "Scooter + Inlineskates"
     },
     {
       "date": "2026-12-10",
@@ -255,7 +245,17 @@
       "helpers": [
         "Gustav"
       ],
-      "comment": "Scooter Only"
+      "comment": "Scooter + Inlineskates"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "15:00",
+      "endTime": "21:00",
+      "helpers": [
+        "Theo",
+        "Tim"
+      ],
+      "comment": "Weihnachtsmarkt: Gratis Eintritt. Offen für alle"
     },
     {
       "date": "2026-12-15",
@@ -264,7 +264,7 @@
       "helpers": [
         "Gustav"
       ],
-      "comment": "Scooter Only"
+      "comment": "Bike + Skateboard"
     },
     {
       "date": "2026-12-17",
@@ -274,7 +274,7 @@
         "Johannes",
         "Konstanze"
       ],
-      "comment": "Scooter Only"
+      "comment": "Scooter + Inlineskates"
     }
   ]
 }
