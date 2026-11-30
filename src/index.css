@@ -186,10 +186,16 @@ a:hover {
     width: 100%;
   }
 
-  th,
-  td {
-    padding: 0.3em 2em 0.3em 0.5em;
+  th {
+    border-bottom: solid 1px grey;
   }
+
+  td {
+    border-bottom: solid 1px lightgrey;
+    padding-bottom: 0.5em;
+    padding-top: 0.5em;
+  }
+
   th,
   td,
   tr {
@@ -203,7 +209,7 @@ a:hover {
   }
 
   ul li {
-    margin-block: .5em;
+    margin-block: 0.5em;
   }
 
   /* Mobile: stack rows into labeled blocks to avoid horizontal overflow */
@@ -218,6 +224,7 @@ a:hover {
     th,
     td,
     tr {
+      border: none;
       display: block;
       width: 100%;
     }
