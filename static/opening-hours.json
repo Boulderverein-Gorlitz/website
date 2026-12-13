@@ -9,6 +9,11 @@
     {
       "from": "2027-01-21",
       "comment": "Rabryka-Workshop"
+    },
+    {
+      "from": "2027-08-06",
+      "to": "2027-08-20",
+      "comment": "Good2U"
     }
   ],
   "openingHours": [
@@ -263,10 +268,11 @@
     },
     {
       "date": "2026-12-15",
-      "startTime": "16:00",
+      "startTime": "16:30",
       "endTime": "19:00",
       "helpers": [
-        "Gustav"
+        "Thomas",
+        "Alrik"
       ],
       "comment": "Scooter + Inlineskates"
     },
@@ -279,6 +285,24 @@
         "Konstanze"
       ],
       "comment": "Bike + Skateboard"
+    },
+    {
+      "date": "2026-01-07",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "helpers": [
+        "Johannes"
+      ],
+      "comment": "Scooter + Inlineskates"
+    },
+    {
+      "date": "2026-01-21",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "helpers": [
+        "Johannes"
+      ],
+      "comment": "Scooter + Inlineskates"
     }
   ]
 }
