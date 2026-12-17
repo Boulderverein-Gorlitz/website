@@ -287,6 +287,16 @@
       "comment": "Bike + Skateboard"
     },
     {
+      "date": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "20:00",
+      "helpers": [
+        "Tim",
+        "Theo"
+      ],
+      "comment": "Offen für Alle"
+    },
+    {
       "date": "2027-01-07",
       "startTime": "16:00",
       "endTime": "19:00",
