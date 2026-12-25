@@ -315,6 +315,15 @@
       "comment": "Bike + Skateboard"
     },
     {
+      "date": "2027-01-08",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "helpers": [
+        "Justin"
+      ],
+      "comment": "Bike + Skateboard"
+    },
+    {
       "date": "2027-01-14",
       "startTime": "16:00",
       "endTime": "19:00",
@@ -322,6 +331,15 @@
         "Johannes"
       ],
       "comment": "Scooter + Inlineskates"
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "helpers": [
+        "Justin"
+      ],
+      "comment": "Bike + Skateboard"
     }
   ]
 }
